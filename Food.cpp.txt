@@ -1,0 +1,40 @@
+#include <iostream>
+using namespace std;
+class Yemek{
+    private:
+    string ad;
+    int porsiyonGram;
+    int kalori;
+    public:
+    Yemek(string a, int p, int k){
+        ad = a;
+        porsiyonGram = p;
+        kalori = k;
+    }
+    Yemek(){
+        ad = "";
+        porsiyonGram = 0;
+        kalori = 0;
+    }
+    void yazdir(){
+    cout << "yemek: " << ad << endl;
+    cout << "gramaj: " << porsiyonGram << endl;
+    cout << "kalori: " << kalori << endl;
+    }
+    void bilgiAta(){
+        cout << "Yemek ismini giriniz " << endl;
+        cin >> ad;
+        cout << "gramaj giriniz "<< endl;
+        cin >> porsiyonGram;
+        cout << "kalori giriniz "<< endl;
+        cin >> kalori;
+    }
+};
+int main() {
+    Yemek y1;
+    Yemek y2("Nugget",250,350);
+    y1.bilgiAta();
+    y1.yazdir();
+    y2.yazdir();
+    return 0;
+}
